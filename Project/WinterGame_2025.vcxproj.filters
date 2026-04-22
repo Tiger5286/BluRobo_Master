@@ -1,0 +1,278 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="GameObjects">
+      <UniqueIdentifier>{455f0d31-5d76-45ef-b087-b0f9a5e5b735}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Scenes">
+      <UniqueIdentifier>{cd89a558-8baa-458c-bf64-1948398e3eb3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="General">
+      <UniqueIdentifier>{e4d11fd0-6ad7-494c-b984-f9141ee88cda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects\Collider">
+      <UniqueIdentifier>{01b8360c-ed2e-43b7-8ed9-3d02cedfc190}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Uncategorized">
+      <UniqueIdentifier>{f9e83647-bc24-4ad2-802f-228e5b335d0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects\Gimmicks">
+      <UniqueIdentifier>{8e200853-a79d-47bd-8a72-3499b4e28ee3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects\Enemys">
+      <UniqueIdentifier>{ee60d94a-90b1-4d43-8ada-ea9d12556e28}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\GameObjects\Bullet.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\GameObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneTitle.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneManager.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneMain.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneBase.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\Geometry.cpp">
+      <Filter>General</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Systems\Input.cpp">
+      <Filter>General</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Systems\Animation.cpp">
+      <Filter>General</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\DebugScene.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\BoxCollider.cpp">
+      <Filter>GameObjects\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\CircleCollider.cpp">
+      <Filter>GameObjects\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\Collider.cpp">
+      <Filter>GameObjects\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Systems\Map.cpp">
+      <Filter>Uncategorized</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Uncategorized</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Application.cpp">
+      <Filter>Uncategorized</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Systems\Camera.cpp">
+      <Filter>Uncategorized</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneStageSelect.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Enemies\Enemy.cpp">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Enemies\FlyEnemy.cpp">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Enemies\JumpEnemy.cpp">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Enemies\WalkEnemy.cpp">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Item.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Gimmick.cpp">
+      <Filter>GameObjects\Gimmicks</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Laser.cpp">
+      <Filter>GameObjects\Gimmicks</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneClear.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\ClearFlag.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Enemies\WalkBoss.cpp">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneGameOver.cpp">
+      <Filter>Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\UI\HPUI.cpp" />
+    <ClCompile Include="Source\Systems\Bg.cpp" />
+    <ClCompile Include="Source\UI\BossHPUI.cpp" />
+    <ClCompile Include="Source\Systems\EnemyManager.cpp" />
+    <ClCompile Include="Source\Systems\Fade.cpp" />
+    <ClCompile Include="Source\GameObjects\Player.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Systems\Stage.cpp" />
+    <ClCompile Include="Source\Systems\GimmickManager.cpp" />
+    <ClCompile Include="Source\Systems\ItemManager.cpp" />
+    <ClCompile Include="Source\GameObjects\Enemies\DroneEnemy.cpp" />
+    <ClCompile Include="Source\Systems\BulletManager.cpp" />
+    <ClCompile Include="Source\Scenes\ScenePause.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\Effect.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\Explosion.cpp" />
+    <ClCompile Include="Source\Systems\EffectManager.cpp" />
+    <ClCompile Include="Source\Systems\DataManager.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\ItemGet.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\SmallDust.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\BigDust.cpp" />
+    <ClCompile Include="Source\GameObjects\Enemies\FlyBoss.cpp" />
+    <ClCompile Include="Source\GameObjects\FallBall.cpp" />
+    <ClCompile Include="Source\GameObjects\Enemies\HammerBoss.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\ExplosionFloor.cpp" />
+    <ClCompile Include="Source\GameObjects\Effects\ExplosionUpward.cpp" />
+    <ClCompile Include="Source\GameObjects\Spike.cpp" />
+    <ClCompile Include="Source\Scenes\TutorialScene.cpp" />
+    <ClCompile Include="Source\Systems\SoundManager.cpp" />
+    <ClCompile Include="Source\Scenes\SceneOption.cpp" />
+    <ClCompile Include="Source\Utility\IntGraphDrawer.cpp" />
+    <ClCompile Include="Source\UI\TutorialUI.cpp" />
+    <ClCompile Include="Source\Title\TitlePlayer.cpp" />
+    <ClCompile Include="Source\Title\TitleEnemy.cpp" />
+    <ClCompile Include="Source\Title\TitleBullet.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\GameObjects\Bullet.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\GameObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneTitle.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneManager.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneMain.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneBase.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Geometry.h">
+      <Filter>General</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Systems\Animation.h">
+      <Filter>General</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\DebugScene.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\BoxCollider.h">
+      <Filter>GameObjects\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\CircleCollider.h">
+      <Filter>GameObjects\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Collider.h">
+      <Filter>GameObjects\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Systems\Input.h">
+      <Filter>General</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Systems\Map.h">
+      <Filter>Uncategorized</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Game.h">
+      <Filter>Uncategorized</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Application.h">
+      <Filter>Uncategorized</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Systems\Camera.h">
+      <Filter>Uncategorized</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneStageSelect.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Enemies\Enemy.h">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Enemies\FlyEnemy.h">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Enemies\JumpEnemy.h">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Enemies\WalkEnemy.h">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Item.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Gimmick.h">
+      <Filter>GameObjects\Gimmicks</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Laser.h">
+      <Filter>GameObjects\Gimmicks</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneClear.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\ClearFlag.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Enemies\WalkBoss.h">
+      <Filter>GameObjects\Enemys</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneGameOver.h">
+      <Filter>Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\UI\HPUI.h" />
+    <ClInclude Include="Source\Systems\Bg.h" />
+    <ClInclude Include="Source\UI\BossHPUI.h" />
+    <ClInclude Include="Source\Systems\EnemyManager.h" />
+    <ClInclude Include="Source\Systems\Fade.h" />
+    <ClInclude Include="Source\GameObjects\Player.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Systems\Stage.h" />
+    <ClInclude Include="Source\Systems\GimmickManager.h" />
+    <ClInclude Include="Source\Systems\ItemManager.h" />
+    <ClInclude Include="Source\GameObjects\Enemies\DroneEnemy.h" />
+    <ClInclude Include="Source\Systems\BulletManager.h" />
+    <ClInclude Include="Source\Scenes\ScenePause.h" />
+    <ClInclude Include="Source\GameObjects\Effects\Effect.h" />
+    <ClInclude Include="Source\GameObjects\Effects\Explosion.h" />
+    <ClInclude Include="Source\Systems\EffectManager.h" />
+    <ClInclude Include="Source\Systems\DataManager.h" />
+    <ClInclude Include="Source\GameObjects\Effects\ItemGet.h" />
+    <ClInclude Include="Source\GameObjects\Effects\SmallDust.h" />
+    <ClInclude Include="Source\GameObjects\Effects\BigDust.h" />
+    <ClInclude Include="Source\GameObjects\Enemies\FlyBoss.h" />
+    <ClInclude Include="Source\GameObjects\FallBall.h" />
+    <ClInclude Include="Source\GameObjects\Enemies\HammerBoss.h" />
+    <ClInclude Include="Source\GameObjects\Effects\ExplosionFloor.h" />
+    <ClInclude Include="Source\GameObjects\Effects\ExplosionUpward.h" />
+    <ClInclude Include="Source\GameObjects\Spike.h" />
+    <ClInclude Include="Source\Scenes\TutorialScene.h" />
+    <ClInclude Include="Source\Systems\SoundManager.h" />
+    <ClInclude Include="Source\Scenes\SceneOption.h" />
+    <ClInclude Include="Source\Utility\IntGraphDrawer.h" />
+    <ClInclude Include="Source\UI\TutorialUI.h" />
+    <ClInclude Include="Source\Title\TitlePlayer.h" />
+    <ClInclude Include="Source\Title\TitleEnemy.h" />
+    <ClInclude Include="Source\Title\TitleBullet.h" />
+  </ItemGroup>
+</Project>
